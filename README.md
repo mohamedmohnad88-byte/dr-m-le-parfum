@@ -4,9 +4,12 @@ Interactive 3D fragrance atelier site for DR_M LE PARFUM (Arabic RTL with an Eng
 
 Live: https://mohamedmohnad88-byte.github.io/dr-m-le-parfum/
 
-## What is in this repo
+## Files
 
-- `index.html`, `main.js`, `main.css` - the built site, served directly by GitHub Pages from the repository root.
-- `dr-m-le-parfum-source.zip` - the full Vite + React (TypeScript) source. Unzip, `npm install`, `npm run build` to rebuild.
+- `index.html` - page shell, metadata and fonts.
+- `main.js` and `vendor.js` - the built application (React app plus vendor bundle).
+- `main.css` - styles.
+
+GitHub Pages publishes this repository from the `main` branch, root folder.
 
 (C) 2026 DR_M LE PARFUM - all rights reserved.
