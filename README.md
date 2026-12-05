@@ -1,15 +1,15 @@
 # DR_M LE PARFUM
 
-Interactive 3D fragrance atelier site for DR_M LE PARFUM (Arabic RTL with an English toggle).
+Single-file interactive 3D fragrance site for DR_M LE PARFUM (English with an Arabic RTL toggle).
 
 Live: https://mohamedmohnad88-byte.github.io/dr-m-le-parfum/
 
 ## Files
 
-- `index.html` - page shell, metadata and fonts.
-- `main.js` and `vendor.js` - the built application (React app plus vendor bundle).
-- `main.css` - styles.
+- `index.html` - the whole site: markup, styles, Three.js scene, GSAP animation and copy. This is the source, no build step.
+- `MODELS.md` - notes on the optional `.glb` bottle models.
+- `models/` - drop `.glb` flacon files here and set `CONFIG.assets.useModelFiles` to `true` in `index.html`.
 
-GitHub Pages publishes this repository from the `main` branch, root folder.
+Three.js, GSAP and Lenis load from jsDelivr, so the page needs an internet connection.
 
-(C) 2026 DR_M LE PARFUM - all rights reserved.
+© 2026 DR_M LE PARFUM - all rights reserved.
